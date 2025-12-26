@@ -1,0 +1,33 @@
+:root {
+    font-size: 12px;
+}
+
+.card {
+    font-size: 1.5rem;
+}
+
+#p11 {
+    font-size: 2em;
+}
+
+.pragraf {
+    font-size: 4rem;
+}
+
+p span {
+    font-size: 1.5em;
+}
+
+a.active {
+    border-bottom: 2px solid green;
+    border-radius: 4px;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
